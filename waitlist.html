@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-page="waitlist">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AskVeyza | Waitlist</title>
+    <meta name="description" content="Join the AskVeyza waitlist for early access and referral launch rewards." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"><span class="brand-mark">◎</span><span class="brand-name">AskVeyza</span></a>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+        <nav class="nav" id="navMenu">
+          <a data-nav="home" href="index.html">Home</a>
+          <a data-nav="how" href="how-it-works.html">How It Works</a>
+          <a data-nav="pricing" href="pricing.html">Pricing</a>
+          <a data-nav="demo" href="demo.html">Demo</a>
+          <a data-nav="waitlist" href="waitlist.html">Waitlist</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="section">
+        <div class="container">
+          <p class="kicker">Early Access</p>
+          <h1 class="page-title">Join the AskVeyza Waitlist</h1>
+          <p class="copy">Get early access and launch updates for your business.</p>
+        </div>
+      </section>
+
+      <section class="section section-tight">
+        <div class="container waitlist-layout">
+          <article class="card waitlist-form-card">
+            <h2 class="section-title">Get on the list</h2>
+            <form id="waitlistForm" class="waitlist-form">
+              <label class="form-label">
+                Full Name
+                <input class="form-input" name="name" type="text" required />
+              </label>
+              <label class="form-label">
+                Email Address
+                <input class="form-input" name="email" type="email" required />
+              </label>
+              <label class="form-label">
+                Business Name
+                <input class="form-input" name="business" type="text" required />
+              </label>
+              <label class="form-label">
+                Business Type
+                <select class="form-select" name="businessType" required>
+                  <option value="">Select business type</option>
+                  <option>Service Business</option>
+                  <option>Restaurant / Cafe</option>
+                  <option>Retail Store</option>
+                  <option>Consulting / Professional</option>
+                  <option>Medical / Dental</option>
+                  <option>Home Services</option>
+                  <option>Booking-First Business</option>
+                </select>
+              </label>
+              <label class="form-label">
+                Website or Booking Link (optional)
+                <input class="form-input" name="website" type="url" />
+              </label>
+              <button class="btn btn-primary" type="submit">Join Waitlist</button>
+            </form>
+            <p id="waitlistSuccess" class="waitlist-success" hidden>You’re on the list. We’ll keep you updated.</p>
+            <p id="waitlistError" class="waitlist-error" hidden>Please try again.</p>
+          </article>
+
+          <aside class="waitlist-side">
+            <article class="card waitlist-reasons">
+              <h3>Why join now</h3>
+              <ul class="compat-list">
+                <li>Early access to AskVeyza</li>
+                <li>Priority updates and launch news</li>
+                <li>Access to special launch offers</li>
+              </ul>
+            </article>
+
+            <article class="card referral-promo-card">
+              <p class="kicker">Referral Promotion</p>
+              <h3>Refer a friend and earn 3 free months of Growth.</h3>
+              <p>Refer a business owner who becomes a customer and unlock 3 months of Growth free.</p>
+              <ul class="compat-list">
+                <li>Share AskVeyza with a friend or business owner</li>
+                <li>If they sign up as a paid customer, you qualify</li>
+                <li>Reward: 3 months of Growth free</li>
+              </ul>
+            </article>
+
+            <article class="card waitlist-referral-card">
+              <h3>Refer someone</h3>
+              <form id="referralForm" class="waitlist-form compact-form">
+                <label class="form-label">
+                  Referrer Name
+                  <input class="form-input" name="referrerName" type="text" required />
+                </label>
+                <label class="form-label">
+                  Referrer Email
+                  <input class="form-input" name="referrerEmail" type="email" required />
+                </label>
+                <label class="form-label">
+                  Referred Person Name
+                  <input class="form-input" name="referredName" type="text" required />
+                </label>
+                <label class="form-label">
+                  Referred Person Email
+                  <input class="form-input" name="referredEmail" type="email" required />
+                </label>
+                <button class="btn btn-outline" type="submit">Submit Referral</button>
+              </form>
+              <p id="referralSuccess" class="waitlist-success" hidden>Thanks! Your referral has been submitted.</p>
+              <p id="referralError" class="waitlist-error" hidden>Please try again.</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <span>© 2026 AskVeyza</span>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="how-it-works.html">How It Works</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="demo.html">Demo</a>
+          <a href="waitlist.html">Waitlist</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
